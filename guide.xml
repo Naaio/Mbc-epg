@@ -7,287 +7,294 @@
 <channel id="MBC5.mu"><display-name>MBC 5</display-name></channel>
 <channel id="MBC11.mu"><display-name>MBC 11</display-name></channel>
 <channel id="MBC16.mu"><display-name>MBC 16</display-name></channel>
-<programme start="20261221002700 +0400" stop="20261221010900 +0400" channel="MBC1.mu"><title>HD - QUANTICO</title></programme>
-<programme start="20261221010900 +0400" stop="20261221022000 +0400" channel="MBC1.mu"><title>HD - COLUMBO</title></programme>
-<programme start="20261221022000 +0400" stop="20261221022300 +0400" channel="MBC1.mu"><title>HD - ODD NEIGHBOURGS</title></programme>
-<programme start="20261221022300 +0400" stop="20261221022800 +0400" channel="MBC1.mu"><title>DELICIOUS MORNING</title></programme>
-<programme start="20261221022800 +0400" stop="20261221023300 +0400" channel="MBC1.mu"><title>ASIATIQUE</title></programme>
-<programme start="20261221023300 +0400" stop="20261221023900 +0400" channel="MBC1.mu"><title>LITTLE GOURMET</title></programme>
-<programme start="20261221023900 +0400" stop="20261221032800 +0400" channel="MBC1.mu"><title>LE CERCLE DE FEU / RODA DE FOGO</title></programme>
-<programme start="20261221032800 +0400" stop="20261221035200 +0400" channel="MBC1.mu"><title>L'AMOUR N'A PAS DE RECETTE / EL AMOR NO TIENE RECETA</title></programme>
-<programme start="20261221035200 +0400" stop="20261221041500 +0400" channel="MBC1.mu"><title>LES LARMES DE LA TERRE/TERRA E PAIXAO</title></programme>
-<programme start="20261221041500 +0400" stop="20261221043600 +0400" channel="MBC1.mu"><title>UNE FAMILLE PAS SI PARFAITE / SI NOS DEJAN</title></programme>
-<programme start="20261221043600 +0400" stop="20261221052100 +0400" channel="MBC1.mu"><title>LE ROMAN DE LA VIE / PÁGINAS DA VIDA</title></programme>
-<programme start="20261221052100 +0400" stop="20261221054400 +0400" channel="MBC1.mu"><title>HD - L'HERITIERE / LA HERENCIA</title></programme>
-<programme start="20261221054400 +0400" stop="20261221061000 +0400" channel="MBC1.mu"><title>HD - L'HERITIERE / LA HERENCIA</title></programme>
-<programme start="20261221061000 +0400" stop="20261221061200 +0400" channel="MBC1.mu"><title>L'HYMNE NATIONAL</title></programme>
-<programme start="20261221061200 +0400" stop="20261221063600 +0400" channel="MBC1.mu"><title>HD - L'AMOUR INVINCIBLE / EL AMOR INVENCIBLE</title></programme>
-<programme start="20261221063600 +0400" stop="20261221070100 +0400" channel="MBC1.mu"><title>HD - L'AMOUR INVINCIBLE / EL AMOR INVENCIBLE</title></programme>
-<programme start="20261221070100 +0400" stop="20261221074200 +0400" channel="MBC1.mu"><title>HD - S.W.A.T.</title></programme>
-<programme start="20261221074200 +0400" stop="20261221080700 +0400" channel="MBC1.mu"><title>HD - UN AMOUR SAUVAGE/PANTANAL</title></programme>
-<programme start="20261221080700 +0400" stop="20261221083300 +0400" channel="MBC1.mu"><title>HD - UN AMOUR SAUVAGE/PANTANAL</title></programme>
-<programme start="20261221083300 +0400" stop="20261221085600 +0400" channel="MBC1.mu"><title>LES LARMES DE LA TERRE/TERRA E PAIXAO</title></programme>
-<programme start="20261221085600 +0400" stop="20261221092200 +0400" channel="MBC1.mu"><title>L'AMOUR N'A PAS DE RECETTE / EL AMOR NO TIENE RECETA</title></programme>
-<programme start="20261221092200 +0400" stop="20261221113200 +0400" channel="MBC1.mu"><title>YOLO CHINA</title></programme>
-<programme start="20261221113200 +0400" stop="20261221120000 +0400" channel="MBC1.mu"><title>SIGHTLESS LOVE / SIN TU MIRADA</title></programme>
-<programme start="20261221120000 +0400" stop="20261221122600 +0400" channel="MBC1.mu"><title>LE JOURNAL DE LA MI-JOURNEE</title></programme>
-<programme start="20261221122600 +0400" stop="20261221132000 +0400" channel="MBC1.mu"><title>LE CERCLE DE FEU / RODA DE FOGO</title></programme>
-<programme start="20261221132000 +0400" stop="20261221134600 +0400" channel="MBC1.mu"><title>HD - LYING HEART / CORAZON QUE MIENTE</title></programme>
-<programme start="20261221134600 +0400" stop="20261221141100 +0400" channel="MBC1.mu"><title>UNE FAMILLE PAS SI PARFAITE / SI NOS DEJAN</title></programme>
-<programme start="20261221141100 +0400" stop="20261221150000 +0400" channel="MBC1.mu"><title>ÉCLATS DE VIE / BROKEN LIVES</title></programme>
-<programme start="20261221150000 +0400" stop="20261221153000 +0400" channel="MBC1.mu"><title>SAMACHAR</title></programme>
-<programme start="20261221153000 +0400" stop="20261221162000 +0400" channel="MBC1.mu"><title>MACGYVER</title></programme>
-<programme start="20261221162000 +0400" stop="20261221172100 +0400" channel="MBC1.mu"><title>DESCENDANTS OF THE SUN</title></programme>
-<programme start="20261221172100 +0400" stop="20261221173000 +0400" channel="MBC1.mu"><title>DELICIOUS MORNING</title></programme>
-<programme start="20261221173000 +0400" stop="20261221180000 +0400" channel="MBC1.mu"><title>SIGHTLESS LOVE / SIN TU MIRADA</title></programme>
-<programme start="20261221180000 +0400" stop="20261221183000 +0400" channel="MBC1.mu"><title>SAMACHAR</title></programme>
-<programme start="20261221183000 +0400" stop="20261221183200 +0400" channel="MBC1.mu"><title>SAYINGS RADHA KRISHNA</title></programme>
-<programme start="20261221183200 +0400" stop="20261221185700 +0400" channel="MBC1.mu"><title>SHIV SHAKTI</title></programme>
-<programme start="20261221185700 +0400" stop="20261221193000 +0400" channel="MBC1.mu"><title>SAVER KILTIREL</title></programme>
-<programme start="20261221193000 +0400" stop="20261221200000 +0400" channel="MBC1.mu"><title>LE JOURNAL TELEVISE</title></programme>
-<programme start="20261221200000 +0400" stop="20261221200400 +0400" channel="MBC1.mu"><title>LA METEO</title></programme>
-<programme start="20261221200400 +0400" stop="20261221201500 +0400" channel="MBC1.mu"><title>LE JOURNAL DES SPORTS</title></programme>
-<programme start="20261221201500 +0400" stop="20261221202400 +0400" channel="MBC1.mu"><title>NOU TRAVAY NOU LAVENIR</title></programme>
-<programme start="20261221202400 +0400" stop="20261221210800 +0400" channel="MBC1.mu"><title>FIRE COUNTRY</title></programme>
-<programme start="20261221210800 +0400" stop="20261221215200 +0400" channel="MBC1.mu"><title>RELIC HUNTER / SYDNEY FOX, L'AVENTURIÈRE</title></programme>
-<programme start="20261221215200 +0400" stop="20261221224200 +0400" channel="MBC1.mu"><title>LE CERCLE DE FEU / RODA DE FOGO</title></programme>
-<programme start="20261221224200 +0400" stop="20261221230700 +0400" channel="MBC1.mu"><title>SIGHTLESS LOVE / SIN TU MIRADA</title></programme>
-<programme start="20261221230700 +0400" stop="20261221233000 +0400" channel="MBC1.mu"><title>HD - VIDEO KILLED THE RADIO STAR</title></programme>
-<programme start="20261221233000 +0400" stop="20261222000000 +0400" channel="MBC1.mu"><title>LE JOURNAL TELEVISE (REDIFFUSION)</title></programme>
-<programme start="20261221001700 +0400" stop="20261221004800 +0400" channel="MBC2.mu"><title>RODRIG - ZENN AKTIF</title></programme>
-<programme start="20261221004800 +0400" stop="20261221010100 +0400" channel="MBC2.mu"><title>TOC TOC DOC</title></programme>
-<programme start="20261221010100 +0400" stop="20261221011900 +0400" channel="MBC2.mu"><title>RODRIGUES: NU LAKWIZIN</title></programme>
-<programme start="20261221011900 +0400" stop="20261221013500 +0400" channel="MBC2.mu"><title>ANOU KOMBAT LADROG</title></programme>
-<programme start="20261221013500 +0400" stop="20261221021100 +0400" channel="MBC2.mu"><title>METIE</title></programme>
-<programme start="20261221021100 +0400" stop="20261221025600 +0400" channel="MBC2.mu"><title>NU RASINN</title></programme>
-<programme start="20261221025600 +0400" stop="20261221032500 +0400" channel="MBC2.mu"><title>MON JARDIN MA MAISON</title></programme>
-<programme start="20261221032500 +0400" stop="20261221033900 +0400" channel="MBC2.mu"><title>ITINERER MORIS</title></programme>
-<programme start="20261221033900 +0400" stop="20261221043300 +0400" channel="MBC2.mu"><title>LES KLIPS</title></programme>
-<programme start="20261221043300 +0400" stop="20261221050100 +0400" channel="MBC2.mu"><title>MORISIEN KONN OU LA SANTE</title></programme>
-<programme start="20261221050100 +0400" stop="20261221053100 +0400" channel="MBC2.mu"><title>VIE LOTO MORIS</title></programme>
-<programme start="20261221053100 +0400" stop="20261221054900 +0400" channel="MBC2.mu"><title>SON LADAN MEM</title></programme>
-<programme start="20261221054900 +0400" stop="20261221060000 +0400" channel="MBC2.mu"><title>TOC TOC DOC</title></programme>
-<programme start="20261221060000 +0400" stop="20261221091300 +0400" channel="MBC2.mu"><title>LA MATINALE - RADIO MAURICE</title></programme>
-<programme start="20261221091300 +0400" stop="20261221092900 +0400" channel="MBC2.mu"><title>ANOU KOMBAT LADROG</title></programme>
-<programme start="20261221092900 +0400" stop="20261221100500 +0400" channel="MBC2.mu"><title>METIE</title></programme>
-<programme start="20261221100500 +0400" stop="20261221102000 +0400" channel="MBC2.mu"><title>ITINERER MORIS</title></programme>
-<programme start="20261221102000 +0400" stop="20261221104000 +0400" channel="MBC2.mu"><title>URGENCE ENERGETIQUE</title></programme>
-<programme start="20261221104000 +0400" stop="20261221105300 +0400" channel="MBC2.mu"><title>RODRIG PROG : PLAT DU CHEF</title></programme>
-<programme start="20261221105300 +0400" stop="20261221110400 +0400" channel="MBC2.mu"><title>RODRIG PROG : PLAT DU CHEF</title></programme>
-<programme start="20261221110400 +0400" stop="20261221120000 +0400" channel="MBC2.mu"><title>LES KLIPS</title></programme>
-<programme start="20261221120000 +0400" stop="20261221124800 +0400" channel="MBC2.mu"><title>NU RASINN</title></programme>
-<programme start="20261221124800 +0400" stop="20261221125500 +0400" channel="MBC2.mu"><title>LA JOURNEE SOUS LE REGARD DU SEIGNEUR</title></programme>
-<programme start="20261221125500 +0400" stop="20261221135300 +0400" channel="MBC2.mu"><title>HD - CYBERHARCÈLEMENT : BRISER LE SILENCE</title></programme>
-<programme start="20261221135300 +0400" stop="20261221142500 +0400" channel="MBC2.mu"><title>RODRIG - ZENN AKTIF</title></programme>
-<programme start="20261221142500 +0400" stop="20261221144600 +0400" channel="MBC2.mu"><title>SON LADAN MEM</title></programme>
-<programme start="20261221144600 +0400" stop="20261221151500 +0400" channel="MBC2.mu"><title>PALETTE</title></programme>
-<programme start="20261221151500 +0400" stop="20261221153000 +0400" channel="MBC2.mu"><title>METIE</title></programme>
-<programme start="20261221153000 +0400" stop="20261221154300 +0400" channel="MBC2.mu"><title>RODRIG PROG : PLAT DU CHEF</title></programme>
-<programme start="20261221154300 +0400" stop="20261221155600 +0400" channel="MBC2.mu"><title>RODRIG PROG : PLAT DU CHEF</title></programme>
-<programme start="20261221155600 +0400" stop="20261221165100 +0400" channel="MBC2.mu"><title>LES KLIPS</title></programme>
-<programme start="20261221165100 +0400" stop="20261221170000 +0400" channel="MBC2.mu"><title>LA JOURNEE SOUS LE REGARD DU SEIGNEUR</title></programme>
-<programme start="20261221170000 +0400" stop="20261221173100 +0400" channel="MBC2.mu"><title>MORISIEN KONN OU LA SANTE</title></programme>
-<programme start="20261221173100 +0400" stop="20261221180000 +0400" channel="MBC2.mu"><title>SAVER KILTIREL</title></programme>
-<programme start="20261221180000 +0400" stop="20261221183000 +0400" channel="MBC2.mu"><title>UNE FAMILLE PAS SI PARFAITE / SI NOS DEJAN</title></programme>
-<programme start="20261221183000 +0400" stop="20261221190000 +0400" channel="MBC2.mu"><title>L'AMOUR N'A PAS DE RECETTE / EL AMOR NO TIENE RECETA</title></programme>
-<programme start="20261221190000 +0400" stop="20261221192100 +0400" channel="MBC2.mu"><title>ZOURNAL KREOL</title></programme>
-<programme start="20261221192100 +0400" stop="20261221192700 +0400" channel="MBC2.mu"><title>SUR UN AIR DE NOEL</title></programme>
-<programme start="20261221192700 +0400" stop="20261221200000 +0400" channel="MBC2.mu"><title>RODRIG PROG : SOINS POUR LES FETES</title></programme>
-<programme start="20261221200000 +0400" stop="20261221201500 +0400" channel="MBC2.mu"><title>ZOURNAL RODRIG</title></programme>
-<programme start="20261221201500 +0400" stop="20261221204800 +0400" channel="MBC2.mu"><title>BLE VER</title></programme>
-<programme start="20261221204800 +0400" stop="20261221213100 +0400" channel="MBC2.mu"><title>GOSPEL WEEK</title></programme>
-<programme start="20261221213100 +0400" stop="20261221220100 +0400" channel="MBC2.mu"><title>MORISIEN KONN OU LA SANTE</title></programme>
-<programme start="20261221220100 +0400" stop="20261221222100 +0400" channel="MBC2.mu"><title>19 MINUTES - LE POINT</title></programme>
-<programme start="20261221222100 +0400" stop="20261221224100 +0400" channel="MBC2.mu"><title>NOEL MAZIK</title></programme>
-<programme start="20261221224100 +0400" stop="20261221225400 +0400" channel="MBC2.mu"><title>TOC TOC DOC</title></programme>
-<programme start="20261221225400 +0400" stop="20261221230000 +0400" channel="MBC2.mu"><title>LA JOURNEE SOUS LE REGARD DU SEIGNEUR</title></programme>
-<programme start="20261221230000 +0400" stop="20261221232000 +0400" channel="MBC2.mu"><title>ZOURNAL KREOL (REDIFFUSION)</title></programme>
-<programme start="20261221232000 +0400" stop="20261221233500 +0400" channel="MBC2.mu"><title>METIE</title></programme>
-<programme start="20261221233500 +0400" stop="20261222000000 +0400" channel="MBC2.mu"><title>LAVI ZOLI AN XXL</title></programme>
-<programme start="20261221001200 +0400" stop="20261221021200 +0400" channel="MBC3.mu"><title>THE GRAND DIVALI NIGHT 2026</title></programme>
-<programme start="20261221021200 +0400" stop="20261221050000 +0400" channel="MBC3.mu"><title>DIL KA RISHTA</title></programme>
-<programme start="20261221050000 +0400" stop="20261221070000 +0400" channel="MBC3.mu"><title>AASTHA TV</title></programme>
-<programme start="20261221070000 +0400" stop="20261221072500 +0400" channel="MBC3.mu"><title>FITNESS PLUS</title></programme>
-<programme start="20261221072500 +0400" stop="20261221080000 +0400" channel="MBC3.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221080000 +0400" stop="20261221081100 +0400" channel="MBC3.mu"><title>GURU AUR BHOLE</title></programme>
-<programme start="20261221081100 +0400" stop="20261221083200 +0400" channel="MBC3.mu"><title>GURU AUR BHOLE</title></programme>
-<programme start="20261221083200 +0400" stop="20261221090000 +0400" channel="MBC3.mu"><title>TARAK MEHTA</title></programme>
-<programme start="20261221090000 +0400" stop="20261221100000 +0400" channel="MBC3.mu"><title>LIVE FROM STUDIO D</title></programme>
-<programme start="20261221100000 +0400" stop="20261221101900 +0400" channel="MBC3.mu"><title>SENHUR</title></programme>
-<programme start="20261221101900 +0400" stop="20261221103700 +0400" channel="MBC3.mu"><title>SENHUR</title></programme>
-<programme start="20261221103700 +0400" stop="20261221105500 +0400" channel="MBC3.mu"><title>SENHUR</title></programme>
-<programme start="20261221105500 +0400" stop="20261221113000 +0400" channel="MBC3.mu"><title>SENHUR</title></programme>
-<programme start="20261221113000 +0400" stop="20261221120000 +0400" channel="MBC3.mu"><title>SHIV SHAKTI</title></programme>
-<programme start="20261221120000 +0400" stop="20261221145000 +0400" channel="MBC3.mu"><title>ALAG ALAG</title></programme>
-<programme start="20261221145000 +0400" stop="20261221150000 +0400" channel="MBC3.mu"><title>CONNECTING THE DOTS</title></programme>
-<programme start="20261221150000 +0400" stop="20261221152000 +0400" channel="MBC3.mu"><title>SAMACHAR</title></programme>
-<programme start="20261221152000 +0400" stop="20261221152100 +0400" channel="MBC3.mu"><title>SAYINGS RADHA KRISHNA</title></programme>
-<programme start="20261221152100 +0400" stop="20261221154600 +0400" channel="MBC3.mu"><title>SADHGURU SPEAKS</title></programme>
-<programme start="20261221154600 +0400" stop="20261221160800 +0400" channel="MBC3.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221160800 +0400" stop="20261221163000 +0400" channel="MBC3.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221163000 +0400" stop="20261221171000 +0400" channel="MBC3.mu"><title>AAJ KI CHARCHA</title></programme>
-<programme start="20261221171000 +0400" stop="20261221173200 +0400" channel="MBC3.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221173200 +0400" stop="20261221180000 +0400" channel="MBC3.mu"><title>SHIV SHAKTI</title></programme>
-<programme start="20261221180000 +0400" stop="20261221183000 +0400" channel="MBC3.mu"><title>SAMACHAR</title></programme>
-<programme start="20261221183000 +0400" stop="20261221183100 +0400" channel="MBC3.mu"><title>SAYINGS RADHA KRISHNA</title></programme>
-<programme start="20261221183100 +0400" stop="20261221185900 +0400" channel="MBC3.mu"><title>VED KI SHIKSAHEIN</title></programme>
-<programme start="20261221185900 +0400" stop="20261221192500 +0400" channel="MBC3.mu"><title>KALA</title></programme>
-<programme start="20261221192500 +0400" stop="20261221200400 +0400" channel="MBC3.mu"><title>EXCERPTS FROM SHIV ABHISHEK</title></programme>
-<programme start="20261221200400 +0400" stop="20261221203100 +0400" channel="MBC3.mu"><title>CHARCHA</title></programme>
-<programme start="20261221203100 +0400" stop="20261221210000 +0400" channel="MBC3.mu"><title>DHARM YODDHA GARUD</title></programme>
-<programme start="20261221210000 +0400" stop="20261221234300 +0400" channel="MBC3.mu"><title>SOUTEN</title></programme>
-<programme start="20261221234300 +0400" stop="20261222000000 +0400" channel="MBC3.mu"><title>SADHGURU SPEAKS</title></programme>
-<programme start="20261221001800 +0400" stop="20261221013200 +0400" channel="MBC4.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221013200 +0400" stop="20261221015300 +0400" channel="MBC4.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221015300 +0400" stop="20261221022100 +0400" channel="MBC4.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221022100 +0400" stop="20261221024900 +0400" channel="MBC4.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221024900 +0400" stop="20261221031100 +0400" channel="MBC4.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221031100 +0400" stop="20261221033700 +0400" channel="MBC4.mu"><title>KUNDALI BHAGYA</title></programme>
-<programme start="20261221033700 +0400" stop="20261221040500 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
-<programme start="20261221040500 +0400" stop="20261221043000 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
-<programme start="20261221043000 +0400" stop="20261221045700 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
-<programme start="20261221045700 +0400" stop="20261221052500 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
-<programme start="20261221052500 +0400" stop="20261221055300 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
-<programme start="20261221055300 +0400" stop="20261221061900 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221061900 +0400" stop="20261221064400 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221064400 +0400" stop="20261221071200 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221071200 +0400" stop="20261221073400 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221073400 +0400" stop="20261221080100 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221080100 +0400" stop="20261221081200 +0400" channel="MBC4.mu"><title>TARAK MEHTA</title></programme>
-<programme start="20261221081200 +0400" stop="20261221082400 +0400" channel="MBC4.mu"><title>TARAK MEHTA</title></programme>
-<programme start="20261221082400 +0400" stop="20261221084000 +0400" channel="MBC4.mu"><title>TARAK MEHTA</title></programme>
-<programme start="20261221084000 +0400" stop="20261221092800 +0400" channel="MBC4.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221092800 +0400" stop="20261221100000 +0400" channel="MBC4.mu"><title>UDNE KI AASHA</title></programme>
-<programme start="20261221100000 +0400" stop="20261221103000 +0400" channel="MBC4.mu"><title>DO CHUTKI SINDOOR</title></programme>
-<programme start="20261221103000 +0400" stop="20261221105900 +0400" channel="MBC4.mu"><title>PANDYA STORE</title></programme>
-<programme start="20261221105900 +0400" stop="20261221113000 +0400" channel="MBC4.mu"><title>MANNAT – HAR KHUSHI PAANE KI</title></programme>
-<programme start="20261221113000 +0400" stop="20261221120000 +0400" channel="MBC4.mu"><title>SAAVI KI SAVAARI</title></programme>
-<programme start="20261221120000 +0400" stop="20261221122600 +0400" channel="MBC4.mu"><title>ANUPAMAA</title></programme>
-<programme start="20261221122600 +0400" stop="20261221123000 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
-<programme start="20261221123000 +0400" stop="20261221125900 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
-<programme start="20261221125900 +0400" stop="20261221133000 +0400" channel="MBC4.mu"><title>DHRUV TARA</title></programme>
-<programme start="20261221133000 +0400" stop="20261221140000 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221140000 +0400" stop="20261221142500 +0400" channel="MBC4.mu"><title>ALADDIN – NAAM TOH SUNA HOGA</title></programme>
-<programme start="20261221142500 +0400" stop="20261221150000 +0400" channel="MBC4.mu"><title>RADHA MOHAN</title></programme>
-<programme start="20261221150000 +0400" stop="20261221153000 +0400" channel="MBC4.mu"><title>DHARM YODDHA GARUD</title></programme>
-<programme start="20261221153000 +0400" stop="20261221175900 +0400" channel="MBC4.mu"><title>PYARE MOHAN</title></programme>
-<programme start="20261221175900 +0400" stop="20261221182900 +0400" channel="MBC4.mu"><title>SAMACHAR</title></programme>
-<programme start="20261221182900 +0400" stop="20261221183000 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
-<programme start="20261221183000 +0400" stop="20261221190000 +0400" channel="MBC4.mu"><title>UDNE KI AASHA</title></programme>
-<programme start="20261221190000 +0400" stop="20261221192900 +0400" channel="MBC4.mu"><title>DO CHUTKI SINDOOR</title></programme>
-<programme start="20261221192900 +0400" stop="20261221195900 +0400" channel="MBC4.mu"><title>PANDYA STORE</title></programme>
-<programme start="20261221195900 +0400" stop="20261221203000 +0400" channel="MBC4.mu"><title>MANNAT – HAR KHUSHI PAANE KI</title></programme>
-<programme start="20261221203000 +0400" stop="20261221210000 +0400" channel="MBC4.mu"><title>SAAVI KI SAVAARI</title></programme>
-<programme start="20261221210000 +0400" stop="20261221213000 +0400" channel="MBC4.mu"><title>ANUPAMAA</title></programme>
-<programme start="20261221213000 +0400" stop="20261221213100 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
-<programme start="20261221213100 +0400" stop="20261221220100 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
-<programme start="20261221220100 +0400" stop="20261221223100 +0400" channel="MBC4.mu"><title>DHRUV TARA</title></programme>
-<programme start="20261221223100 +0400" stop="20261221230000 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221230000 +0400" stop="20261221233100 +0400" channel="MBC4.mu"><title>ALADDIN – NAAM TOH SUNA HOGA</title></programme>
-<programme start="20261221233100 +0400" stop="20261222000000 +0400" channel="MBC4.mu"><title>PYARE MOHAN</title></programme>
-<programme start="20261221001900 +0400" stop="20261221003300 +0400" channel="MBC5.mu"><title>REV SPECIAL</title></programme>
-<programme start="20261221003300 +0400" stop="20261221004700 +0400" channel="MBC5.mu"><title>TRAVEL</title></programme>
-<programme start="20261221004700 +0400" stop="20261221012900 +0400" channel="MBC5.mu"><title>THE DOLOMITES: SUMMER IN THE ITALIAN ALPS</title></programme>
-<programme start="20261221012900 +0400" stop="20261221015600 +0400" channel="MBC5.mu"><title>ARTS UNVEILED</title></programme>
-<programme start="20261221015600 +0400" stop="20261221023800 +0400" channel="MBC5.mu"><title>PRINCESS FOR A DAY: WEDDINGS IN MOROCCO</title></programme>
-<programme start="20261221023800 +0400" stop="20261221032100 +0400" channel="MBC5.mu"><title>NEELE DANCES THROUGH LIFE</title></programme>
-<programme start="20261221032100 +0400" stop="20261221041300 +0400" channel="MBC5.mu"><title>CONGO'S BLOOD MINERALS: THE ORGANISED LOOTING OF COLTAN MINES</title></programme>
-<programme start="20261221041300 +0400" stop="20261221045600 +0400" channel="MBC5.mu"><title>PFAS-POISONED FOR ETERNITY?</title></programme>
-<programme start="20261221045600 +0400" stop="20261221054700 +0400" channel="MBC5.mu"><title>A LA RECONQUETE DES ROCHEUSES</title></programme>
-<programme start="20261221054700 +0400" stop="20261221060000 +0400" channel="MBC5.mu"><title>PLANET A</title></programme>
-<programme start="20261221060000 +0400" stop="20261221061900 +0400" channel="MBC5.mu"><title>EYE ON SADC</title></programme>
-<programme start="20261221061900 +0400" stop="20261221062600 +0400" channel="MBC5.mu"><title>JAPAN VIDEO TOPICS  2024/2025 NO 1: OCTOBER 2024</title></programme>
-<programme start="20261221062600 +0400" stop="20261221070000 +0400" channel="MBC5.mu"><title>A MEDITERRANEAN JOURNEY</title></programme>
-<programme start="20261221070000 +0400" stop="20261221082100 +0400" channel="MBC5.mu"><title>RETOUR AU TEMPS DES DINOSAURES / TIMESCAPE - BACK TO THE DINOSAUR</title></programme>
-<programme start="20261221082100 +0400" stop="20261221082500 +0400" channel="MBC5.mu"><title>LES CARNETS NATURE DE LULU VROUMETTE / LULU ZIPADOO: NATURE'S NOTEBOOK</title></programme>
-<programme start="20261221082500 +0400" stop="20261221083700 +0400" channel="MBC5.mu"><title>MUSH MUSH AND THE MUSHABLES</title></programme>
-<programme start="20261221083700 +0400" stop="20261221084900 +0400" channel="MBC5.mu"><title>MUSH MUSH AND THE MUSHABLES</title></programme>
-<programme start="20261221084900 +0400" stop="20261221085400 +0400" channel="MBC5.mu"><title>CHARLOTTE AUX FRAISES : À LA CONQUÊTE DE LA GRANDE VILLE / STRAWBERRY SHORTCAKE BERRY IN THE BIG CITY</title></programme>
-<programme start="20261221085400 +0400" stop="20261221101200 +0400" channel="MBC5.mu"><title>ASTERIX AND THE VIKINGS</title></programme>
-<programme start="20261221101200 +0400" stop="20261221102000 +0400" channel="MBC5.mu"><title>ACTION KIDZ</title></programme>
-<programme start="20261221102000 +0400" stop="20261221105500 +0400" channel="MBC5.mu"><title>ALL THE ANSWERS</title></programme>
-<programme start="20261221105500 +0400" stop="20261221112800 +0400" channel="MBC5.mu"><title>FISHERMEN V/S SEALS</title></programme>
-<programme start="20261221112800 +0400" stop="20261221125800 +0400" channel="MBC5.mu"><title>L'ÉPÉE MAGIQUE / THE EVERLASTING STORY</title></programme>
-<programme start="20261221125800 +0400" stop="20261221131200 +0400" channel="MBC5.mu"><title>REV SPECIAL</title></programme>
-<programme start="20261221131200 +0400" stop="20261221132900 +0400" channel="MBC5.mu"><title>TRAVEL</title></programme>
-<programme start="20261221132900 +0400" stop="20261221144600 +0400" channel="MBC5.mu"><title>A MERRY FRIGGIN' CHRISTMAS / MERRY CHRISTMAS MIRACLE</title></programme>
-<programme start="20261221144600 +0400" stop="20261221145500 +0400" channel="MBC5.mu"><title>THE TREFLIK FAMILY</title></programme>
-<programme start="20261221145500 +0400" stop="20261221150600 +0400" channel="MBC5.mu"><title>TAYO THE LITTLE BUS</title></programme>
-<programme start="20261221150600 +0400" stop="20261221151700 +0400" channel="MBC5.mu"><title>ZOUK / ZOUK THE LITTLE WITCH</title></programme>
-<programme start="20261221151700 +0400" stop="20261221154000 +0400" channel="MBC5.mu"><title>GO, DOG. GO! / FONCE, TOUTOU, FONCE !</title></programme>
-<programme start="20261221154000 +0400" stop="20261221155200 +0400" channel="MBC5.mu"><title>LES SCHTROUMPFS / THE SMURFS</title></programme>
-<programme start="20261221155200 +0400" stop="20261221161600 +0400" channel="MBC5.mu"><title>FAST &amp; FURIOUS : SPY RACERS / FAST AND FURIOUS : LES ESPIONS DANS LA COURSE (RIO)</title></programme>
-<programme start="20261221161600 +0400" stop="20261221163900 +0400" channel="MBC5.mu"><title>DRAGONS : THE NINE REALM / DRAGONS : LES NEUF ROYAUMES</title></programme>
-<programme start="20261221163900 +0400" stop="20261221165300 +0400" channel="MBC5.mu"><title>SHUKE ET BEITA 3</title></programme>
-<programme start="20261221165300 +0400" stop="20261221172000 +0400" channel="MBC5.mu"><title>ULTRA VIOLET &amp; BLACK SCORPION</title></programme>
-<programme start="20261221172000 +0400" stop="20261221180200 +0400" channel="MBC5.mu"><title>BIRDS- BEYOND FLIGHT AND FEATHERS</title></programme>
-<programme start="20261221180200 +0400" stop="20261221182900 +0400" channel="MBC5.mu"><title>EYE ON SADC</title></programme>
-<programme start="20261221182900 +0400" stop="20261221183400 +0400" channel="MBC5.mu"><title>DELICIOUS MORNING</title></programme>
-<programme start="20261221183400 +0400" stop="20261221192600 +0400" channel="MBC5.mu"><title>BONANZA</title></programme>
-<programme start="20261221192600 +0400" stop="20261221193000 +0400" channel="MBC5.mu"><title>JAPAN VIDEO TOPICS  2024/2025 NO 2: NOVEMBER 2024</title></programme>
-<programme start="20261221193000 +0400" stop="20261221200200 +0400" channel="MBC5.mu"><title>IN GOOD SHAPE</title></programme>
-<programme start="20261221200200 +0400" stop="20261221203000 +0400" channel="MBC5.mu"><title>LES LARMES DE LA TERRE/TERRA E PAIXAO</title></programme>
-<programme start="20261221203000 +0400" stop="20261221205000 +0400" channel="MBC5.mu"><title>NEWS</title></programme>
-<programme start="20261221205000 +0400" stop="20261221213900 +0400" channel="MBC5.mu"><title>ÉCLATS DE VIE / BROKEN LIVES</title></programme>
-<programme start="20261221213900 +0400" stop="20261221214200 +0400" channel="MBC5.mu"><title>FOOD UP!</title></programme>
-<programme start="20261221214200 +0400" stop="20261221231000 +0400" channel="MBC5.mu"><title>A DANCE IN THE SNOW</title></programme>
-<programme start="20261221231000 +0400" stop="20261221232500 +0400" channel="MBC5.mu"><title>WORDS OF PEACE</title></programme>
-<programme start="20261221232500 +0400" stop="20261221235500 +0400" channel="MBC5.mu"><title>TOMORROW TODAY</title></programme>
-<programme start="20261221235500 +0400" stop="20261222000000 +0400" channel="MBC5.mu"><title>CLIMATE AHOY: HOW SHIPS CAN BECOME CLEANER</title></programme>
-<programme start="20261221001600 +0400" stop="20261221092100 +0400" channel="MBC11.mu"><title>DD SPORTS</title></programme>
-<programme start="20261221092100 +0400" stop="20261221094600 +0400" channel="MBC11.mu"><title>FIBA WORLD BASKET</title></programme>
-<programme start="20261221094600 +0400" stop="20261221101000 +0400" channel="MBC11.mu"><title>ONE ON ONE</title></programme>
-<programme start="20261221101000 +0400" stop="20261221104100 +0400" channel="MBC11.mu"><title>ABU</title></programme>
-<programme start="20261221104100 +0400" stop="20261221113100 +0400" channel="MBC11.mu"><title>FIFA HG CUP 2025</title></programme>
-<programme start="20261221113100 +0400" stop="20261221115100 +0400" channel="MBC11.mu"><title>RACONTE MOI TA PASSION</title></programme>
-<programme start="20261221115100 +0400" stop="20261221121900 +0400" channel="MBC11.mu"><title>REV: THE GLOBAL AUTO AND MOBILITY SHOW</title></programme>
-<programme start="20261221121900 +0400" stop="20261221123200 +0400" channel="MBC11.mu"><title>SPORTS LIFE</title></programme>
-<programme start="20261221123200 +0400" stop="20261221132100 +0400" channel="MBC11.mu"><title>HEAVY WEIGHT</title></programme>
-<programme start="20261221132100 +0400" stop="20261221150600 +0400" channel="MBC11.mu"><title>ABU</title></programme>
-<programme start="20261221150600 +0400" stop="20261221153200 +0400" channel="MBC11.mu"><title>ONE ON ONE</title></programme>
-<programme start="20261221153200 +0400" stop="20261221154700 +0400" channel="MBC11.mu"><title>RACONTE MOI TA PASSION</title></programme>
-<programme start="20261221154700 +0400" stop="20261221161100 +0400" channel="MBC11.mu"><title>ABU</title></programme>
-<programme start="20261221161100 +0400" stop="20261221164100 +0400" channel="MBC11.mu"><title>REV: THE GLOBAL AUTO AND MOBILITY SHOW</title></programme>
-<programme start="20261221164100 +0400" stop="20261221173200 +0400" channel="MBC11.mu"><title>FIFA HG CUP 2025</title></programme>
-<programme start="20261221173200 +0400" stop="20261221175900 +0400" channel="MBC11.mu"><title>FIBA WORLD BASKET</title></programme>
-<programme start="20261221175900 +0400" stop="20261221181400 +0400" channel="MBC11.mu"><title>SPORTS LIFE</title></programme>
-<programme start="20261221181400 +0400" stop="20261221183500 +0400" channel="MBC11.mu"><title>FLASH DASH</title></programme>
-<programme start="20261221183500 +0400" stop="20261221185800 +0400" channel="MBC11.mu"><title>SPORT FISHING WITH DAN HERNANDEZ</title></programme>
-<programme start="20261221185800 +0400" stop="20261221195000 +0400" channel="MBC11.mu"><title>HEAVY WEIGHT</title></programme>
-<programme start="20261221195000 +0400" stop="20261221201500 +0400" channel="MBC11.mu"><title>FOOTBALL REVIEW</title></programme>
-<programme start="20261221201500 +0400" stop="20261221213500 +0400" channel="MBC11.mu"><title>LE TEMPS DES CHAMPIONS</title></programme>
-<programme start="20261221213500 +0400" stop="20261221220000 +0400" channel="MBC11.mu"><title>THE EVOLUTION OF SPORT</title></programme>
-<programme start="20261221220000 +0400" stop="20261221224900 +0400" channel="MBC11.mu"><title>DRIVING FORCE</title></programme>
-<programme start="20261221224900 +0400" stop="20261221231200 +0400" channel="MBC11.mu"><title>SPORT FISHING WITH DAN HERNANDEZ</title></programme>
-<programme start="20261221231200 +0400" stop="20261222000000 +0400" channel="MBC11.mu"><title>FIFA HG CUP 2025</title></programme>
-<programme start="20261221000800 +0400" stop="20261221010700 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221010700 +0400" stop="20261221033900 +0400" channel="MBC16.mu"><title>BARSAAT KI EK RAAT</title></programme>
-<programme start="20261221033900 +0400" stop="20261221040100 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
-<programme start="20261221040100 +0400" stop="20261221041300 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
-<programme start="20261221041300 +0400" stop="20261221042600 +0400" channel="MBC16.mu"><title>GURU AUR BHOLE</title></programme>
-<programme start="20261221042600 +0400" stop="20261221050900 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221050900 +0400" stop="20261221061200 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221061200 +0400" stop="20261221065000 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221065000 +0400" stop="20261221092200 +0400" channel="MBC16.mu"><title>BARSAAT KI EK RAAT</title></programme>
-<programme start="20261221092200 +0400" stop="20261221094400 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
-<programme start="20261221094400 +0400" stop="20261221095600 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
-<programme start="20261221095600 +0400" stop="20261221100900 +0400" channel="MBC16.mu"><title>GURU AUR BHOLE</title></programme>
-<programme start="20261221100900 +0400" stop="20261221105200 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221105200 +0400" stop="20261221115800 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221115800 +0400" stop="20261221125700 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221125700 +0400" stop="20261221152800 +0400" channel="MBC16.mu"><title>BARSAAT KI EK RAAT</title></programme>
-<programme start="20261221152800 +0400" stop="20261221155000 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
-<programme start="20261221155000 +0400" stop="20261221160300 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
-<programme start="20261221160300 +0400" stop="20261221161300 +0400" channel="MBC16.mu"><title>GURU AUR BHOLE</title></programme>
-<programme start="20261221161300 +0400" stop="20261221165600 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221165600 +0400" stop="20261221180200 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221180200 +0400" stop="20261221185800 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
-<programme start="20261221185800 +0400" stop="20261221214100 +0400" channel="MBC16.mu"><title>AGNEEPATH</title></programme>
-<programme start="20261221214100 +0400" stop="20261221220300 +0400" channel="MBC16.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
-<programme start="20261221220300 +0400" stop="20261221222600 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
-<programme start="20261221222600 +0400" stop="20261221223700 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
-<programme start="20261221223700 +0400" stop="20261221224700 +0400" channel="MBC16.mu"><title>GURU AUR BHOLE</title></programme>
-<programme start="20261221224700 +0400" stop="20261221230800 +0400" channel="MBC16.mu"><title>TENALI RAMA  (SERIAL)</title></programme>
-<programme start="20261221230800 +0400" stop="20261221233100 +0400" channel="MBC16.mu"><title>DHARM YODDHA GARUD</title></programme>
-<programme start="20261221233100 +0400" stop="20261222000000 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222000500 +0400" stop="20261222001000 +0400" channel="MBC1.mu"><title>DELICIOUS MORNING</title></programme>
+<programme start="20261222001000 +0400" stop="20261222003300 +0400" channel="MBC1.mu"><title>HD - LYING HEART / CORAZON QUE MIENTE</title></programme>
+<programme start="20261222003300 +0400" stop="20261222003600 +0400" channel="MBC1.mu"><title>HD - NATURAL WONDERS</title></programme>
+<programme start="20261222003600 +0400" stop="20261222012500 +0400" channel="MBC1.mu"><title>HD-WILDFLOWER</title></programme>
+<programme start="20261222012500 +0400" stop="20261222020700 +0400" channel="MBC1.mu"><title>FIRE COUNTRY</title></programme>
+<programme start="20261222020700 +0400" stop="20261222025000 +0400" channel="MBC1.mu"><title>RELIC HUNTER / SYDNEY FOX, L'AVENTURIÈRE</title></programme>
+<programme start="20261222025000 +0400" stop="20261222033900 +0400" channel="MBC1.mu"><title>LE CERCLE DE FEU / RODA DE FOGO</title></programme>
+<programme start="20261222033900 +0400" stop="20261222040300 +0400" channel="MBC1.mu"><title>L'AMOUR N'A PAS DE RECETTE / EL AMOR NO TIENE RECETA</title></programme>
+<programme start="20261222040300 +0400" stop="20261222042900 +0400" channel="MBC1.mu"><title>LES LARMES DE LA TERRE/TERRA E PAIXAO</title></programme>
+<programme start="20261222042900 +0400" stop="20261222045300 +0400" channel="MBC1.mu"><title>UNE FAMILLE PAS SI PARFAITE / SI NOS DEJAN</title></programme>
+<programme start="20261222045300 +0400" stop="20261222053700 +0400" channel="MBC1.mu"><title>LE ROMAN DE LA VIE / PÁGINAS DA VIDA</title></programme>
+<programme start="20261222053700 +0400" stop="20261222060100 +0400" channel="MBC1.mu"><title>HD - L'AMOUR INVINCIBLE / EL AMOR INVENCIBLE</title></programme>
+<programme start="20261222060100 +0400" stop="20261222062600 +0400" channel="MBC1.mu"><title>HD - L'AMOUR INVINCIBLE / EL AMOR INVENCIBLE</title></programme>
+<programme start="20261222062600 +0400" stop="20261222062800 +0400" channel="MBC1.mu"><title>L'HYMNE NATIONAL</title></programme>
+<programme start="20261222062800 +0400" stop="20261222065300 +0400" channel="MBC1.mu"><title>HD - L'AMOUR INVINCIBLE / EL AMOR INVENCIBLE</title></programme>
+<programme start="20261222065300 +0400" stop="20261222072000 +0400" channel="MBC1.mu"><title>HD - L'AMOUR INVINCIBLE / EL AMOR INVENCIBLE</title></programme>
+<programme start="20261222072000 +0400" stop="20261222080600 +0400" channel="MBC1.mu"><title>MACGYVER</title></programme>
+<programme start="20261222080600 +0400" stop="20261222083000 +0400" channel="MBC1.mu"><title>HD - UN AMOUR SAUVAGE/PANTANAL</title></programme>
+<programme start="20261222083000 +0400" stop="20261222085400 +0400" channel="MBC1.mu"><title>HD - UN AMOUR SAUVAGE/PANTANAL</title></programme>
+<programme start="20261222085400 +0400" stop="20261222092000 +0400" channel="MBC1.mu"><title>LES LARMES DE LA TERRE/TERRA E PAIXAO</title></programme>
+<programme start="20261222092000 +0400" stop="20261222094500 +0400" channel="MBC1.mu"><title>L'AMOUR N'A PAS DE RECETTE / EL AMOR NO TIENE RECETA</title></programme>
+<programme start="20261222094500 +0400" stop="20261222111000 +0400" channel="MBC1.mu"><title>HD - A DANCE IN THE SNOW</title></programme>
+<programme start="20261222111000 +0400" stop="20261222113500 +0400" channel="MBC1.mu"><title>HD - VIDEO KILLED THE RADIO STAR</title></programme>
+<programme start="20261222113500 +0400" stop="20261222120000 +0400" channel="MBC1.mu"><title>SIGHTLESS LOVE / SIN TU MIRADA</title></programme>
+<programme start="20261222120000 +0400" stop="20261222122500 +0400" channel="MBC1.mu"><title>LE JOURNAL DE LA MI-JOURNEE</title></programme>
+<programme start="20261222122500 +0400" stop="20261222131500 +0400" channel="MBC1.mu"><title>LE CERCLE DE FEU / RODA DE FOGO</title></programme>
+<programme start="20261222131500 +0400" stop="20261222134500 +0400" channel="MBC1.mu"><title>HD - LYING HEART / CORAZON QUE MIENTE</title></programme>
+<programme start="20261222134500 +0400" stop="20261222141200 +0400" channel="MBC1.mu"><title>UNE FAMILLE PAS SI PARFAITE / SI NOS DEJAN</title></programme>
+<programme start="20261222141200 +0400" stop="20261222150000 +0400" channel="MBC1.mu"><title>ÉCLATS DE VIE / BROKEN LIVES</title></programme>
+<programme start="20261222150000 +0400" stop="20261222152200 +0400" channel="MBC1.mu"><title>SAMACHAR</title></programme>
+<programme start="20261222152200 +0400" stop="20261222153000 +0400" channel="MBC1.mu"><title>HD - ODD NEIGHBOURGS</title></programme>
+<programme start="20261222153000 +0400" stop="20261222161500 +0400" channel="MBC1.mu"><title>FIRE COUNTRY</title></programme>
+<programme start="20261222161500 +0400" stop="20261222170200 +0400" channel="MBC1.mu"><title>RELIC HUNTER / SYDNEY FOX, L'AVENTURIÈRE</title></programme>
+<programme start="20261222170200 +0400" stop="20261222173000 +0400" channel="MBC1.mu"><title>HD - VIDEO KILLED THE RADIO STAR</title></programme>
+<programme start="20261222173000 +0400" stop="20261222180000 +0400" channel="MBC1.mu"><title>SIGHTLESS LOVE / SIN TU MIRADA</title></programme>
+<programme start="20261222180000 +0400" stop="20261222183100 +0400" channel="MBC1.mu"><title>SAMACHAR</title></programme>
+<programme start="20261222183100 +0400" stop="20261222185600 +0400" channel="MBC1.mu"><title>SHIV SHAKTI</title></programme>
+<programme start="20261222185600 +0400" stop="20261222193000 +0400" channel="MBC1.mu"><title>KYUNKI SAAS BHI KABHI BAHU THI</title></programme>
+<programme start="20261222193000 +0400" stop="20261222200000 +0400" channel="MBC1.mu"><title>LE JOURNAL TELEVISE</title></programme>
+<programme start="20261222200000 +0400" stop="20261222200400 +0400" channel="MBC1.mu"><title>LA METEO</title></programme>
+<programme start="20261222200400 +0400" stop="20261222202000 +0400" channel="MBC1.mu"><title>LE JOURNAL DES SPORTS</title></programme>
+<programme start="20261222202000 +0400" stop="20261222212000 +0400" channel="MBC1.mu"><title>DOSSIER - U.S.- AFRICA BUSINESS SUMMIT : AU-DELA DU SOMMET</title></programme>
+<programme start="20261222212000 +0400" stop="20261222224200 +0400" channel="MBC1.mu"><title>HD - WELCOME TO CHRISTMAS</title></programme>
+<programme start="20261222224200 +0400" stop="20261222233100 +0400" channel="MBC1.mu"><title>LE CERCLE DE FEU / RODA DE FOGO</title></programme>
+<programme start="20261222233100 +0400" stop="20261222235700 +0400" channel="MBC1.mu"><title>SIGHTLESS LOVE / SIN TU MIRADA</title></programme>
+<programme start="20261222235700 +0400" stop="20261223000000 +0400" channel="MBC1.mu"><title>LE JOURNAL TELEVISE (REDIFFUSION)</title></programme>
+<programme start="20261222000200 +0400" stop="20261222002900 +0400" channel="MBC2.mu"><title>AGIR ENSEMBLE</title></programme>
+<programme start="20261222002900 +0400" stop="20261222004400 +0400" channel="MBC2.mu"><title>SON LADAN MEM</title></programme>
+<programme start="20261222004400 +0400" stop="20261222005700 +0400" channel="MBC2.mu"><title>RODRIG PROG : PLAT DU CHEF</title></programme>
+<programme start="20261222005700 +0400" stop="20261222010700 +0400" channel="MBC2.mu"><title>RODRIG PROG : PLAT DU CHEF</title></programme>
+<programme start="20261222010700 +0400" stop="20261222013200 +0400" channel="MBC2.mu"><title>SAVER KILTIREL</title></programme>
+<programme start="20261222013200 +0400" stop="20261222020200 +0400" channel="MBC2.mu"><title>RODRIG PROG : SOINS POUR LES FETES</title></programme>
+<programme start="20261222020200 +0400" stop="20261222021500 +0400" channel="MBC2.mu"><title>COIN JARDIN</title></programme>
+<programme start="20261222021500 +0400" stop="20261222024600 +0400" channel="MBC2.mu"><title>BLE VER</title></programme>
+<programme start="20261222024600 +0400" stop="20261222032700 +0400" channel="MBC2.mu"><title>GOSPEL WEEK</title></programme>
+<programme start="20261222032700 +0400" stop="20261222034400 +0400" channel="MBC2.mu"><title>CLIN D'OEIL</title></programme>
+<programme start="20261222034400 +0400" stop="20261222041000 +0400" channel="MBC2.mu"><title>MORISIEN KONN OU LA SANTE</title></programme>
+<programme start="20261222041000 +0400" stop="20261222043600 +0400" channel="MBC2.mu"><title>SAVER KILTIREL</title></programme>
+<programme start="20261222043600 +0400" stop="20261222045600 +0400" channel="MBC2.mu"><title>19 MINUTES - LE POINT</title></programme>
+<programme start="20261222045600 +0400" stop="20261222051600 +0400" channel="MBC2.mu"><title>NOEL MAZIK</title></programme>
+<programme start="20261222051600 +0400" stop="20261222052900 +0400" channel="MBC2.mu"><title>TOC TOC DOC</title></programme>
+<programme start="20261222052900 +0400" stop="20261222054200 +0400" channel="MBC2.mu"><title>NOU LATER NOU LAMER NOU RISES</title></programme>
+<programme start="20261222054200 +0400" stop="20261222060000 +0400" channel="MBC2.mu"><title>SON LADAN MEM</title></programme>
+<programme start="20261222060000 +0400" stop="20261222091200 +0400" channel="MBC2.mu"><title>LA MATINALE - RADIO MAURICE</title></programme>
+<programme start="20261222091200 +0400" stop="20261222094300 +0400" channel="MBC2.mu"><title>BLE VER</title></programme>
+<programme start="20261222094300 +0400" stop="20261222101500 +0400" channel="MBC2.mu"><title>MORISIEN KONN OU LA SANTE</title></programme>
+<programme start="20261222101500 +0400" stop="20261222103900 +0400" channel="MBC2.mu"><title>RODRIG PROG : SAVER LOKAL</title></programme>
+<programme start="20261222103900 +0400" stop="20261222112100 +0400" channel="MBC2.mu"><title>GOSPEL WEEK</title></programme>
+<programme start="20261222112100 +0400" stop="20261222114100 +0400" channel="MBC2.mu"><title>19 MINUTES - LE POINT</title></programme>
+<programme start="20261222114100 +0400" stop="20261222120200 +0400" channel="MBC2.mu"><title>NOEL MAZIK</title></programme>
+<programme start="20261222120200 +0400" stop="20261222122300 +0400" channel="MBC2.mu"><title>CLIN D'OEIL</title></programme>
+<programme start="20261222122300 +0400" stop="20261222123700 +0400" channel="MBC2.mu"><title>TOC TOC DOC</title></programme>
+<programme start="20261222123700 +0400" stop="20261222130700 +0400" channel="MBC2.mu"><title>LAVI ZOLI AN XXL</title></programme>
+<programme start="20261222130700 +0400" stop="20261222131700 +0400" channel="MBC2.mu"><title>LA JOURNEE SOUS LE REGARD DU SEIGNEUR</title></programme>
+<programme start="20261222131700 +0400" stop="20261222134300 +0400" channel="MBC2.mu"><title>SAVER KILTIREL</title></programme>
+<programme start="20261222134300 +0400" stop="20261222140300 +0400" channel="MBC2.mu"><title>PROZE DIME</title></programme>
+<programme start="20261222140300 +0400" stop="20261222143600 +0400" channel="MBC2.mu"><title>RODRIG PROG : SOINS POUR LES FETES</title></programme>
+<programme start="20261222143600 +0400" stop="20261222145100 +0400" channel="MBC2.mu"><title>COIN JARDIN</title></programme>
+<programme start="20261222145100 +0400" stop="20261222150700 +0400" channel="MBC2.mu"><title>RETROVIZER</title></programme>
+<programme start="20261222150700 +0400" stop="20261222152200 +0400" channel="MBC2.mu"><title>FEE MAIN  (SPECIAL NOEL)</title></programme>
+<programme start="20261222152200 +0400" stop="20261222154600 +0400" channel="MBC2.mu"><title>RODRIG PROG : SAVER LOKAL</title></programme>
+<programme start="20261222154600 +0400" stop="20261222161800 +0400" channel="MBC2.mu"><title>BLE VER</title></programme>
+<programme start="20261222161800 +0400" stop="20261222170000 +0400" channel="MBC2.mu"><title>GOSPEL WEEK</title></programme>
+<programme start="20261222170000 +0400" stop="20261222170700 +0400" channel="MBC2.mu"><title>LA JOURNEE SOUS LE REGARD DU SEIGNEUR</title></programme>
+<programme start="20261222170700 +0400" stop="20261222180000 +0400" channel="MBC2.mu"><title>UN FOULARD POUR UNE CAUSE</title></programme>
+<programme start="20261222180000 +0400" stop="20261222183000 +0400" channel="MBC2.mu"><title>UNE FAMILLE PAS SI PARFAITE / SI NOS DEJAN</title></programme>
+<programme start="20261222183000 +0400" stop="20261222190100 +0400" channel="MBC2.mu"><title>L'AMOUR N'A PAS DE RECETTE / EL AMOR NO TIENE RECETA</title></programme>
+<programme start="20261222190100 +0400" stop="20261222192200 +0400" channel="MBC2.mu"><title>ZOURNAL KREOL</title></programme>
+<programme start="20261222192200 +0400" stop="20261222193400 +0400" channel="MBC2.mu"><title>SUR UN AIR DE NOEL</title></programme>
+<programme start="20261222193400 +0400" stop="20261222194800 +0400" channel="MBC2.mu"><title>RODRIG PROG - DECO POUR LES FETES</title></programme>
+<programme start="20261222194800 +0400" stop="20261222200100 +0400" channel="MBC2.mu"><title>TOC TOC DOC</title></programme>
+<programme start="20261222200100 +0400" stop="20261222201700 +0400" channel="MBC2.mu"><title>ZOURNAL RODRIG</title></programme>
+<programme start="20261222201700 +0400" stop="20261222204700 +0400" channel="MBC2.mu"><title>PRIORITE SANTE</title></programme>
+<programme start="20261222204700 +0400" stop="20261222214600 +0400" channel="MBC2.mu"><title>SONGS FOR THE SEASON</title></programme>
+<programme start="20261222214600 +0400" stop="20261222221700 +0400" channel="MBC2.mu"><title>METIE</title></programme>
+<programme start="20261222221700 +0400" stop="20261222224300 +0400" channel="MBC2.mu"><title>KONN OU DRWA</title></programme>
+<programme start="20261222224300 +0400" stop="20261222230200 +0400" channel="MBC2.mu"><title>TOUS EGAUX</title></programme>
+<programme start="20261222230200 +0400" stop="20261222232200 +0400" channel="MBC2.mu"><title>ZOURNAL KREOL (REDIFFUSION)</title></programme>
+<programme start="20261222232200 +0400" stop="20261222232700 +0400" channel="MBC2.mu"><title>LA JOURNEE SOUS LE REGARD DU SEIGNEUR</title></programme>
+<programme start="20261222232700 +0400" stop="20261222234200 +0400" channel="MBC2.mu"><title>FEE MAIN  (SPECIAL NOEL)</title></programme>
+<programme start="20261222234200 +0400" stop="20261223000000 +0400" channel="MBC2.mu"><title>MUSIC TOUR 2025</title></programme>
+<programme start="20261222000700 +0400" stop="20261222002800 +0400" channel="MBC3.mu"><title>SHRIMAD RAMAYAN</title></programme>
+<programme start="20261222002800 +0400" stop="20261222005100 +0400" channel="MBC3.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222005100 +0400" stop="20261222011900 +0400" channel="MBC3.mu"><title>VED KI SHIKSAHEIN</title></programme>
+<programme start="20261222011900 +0400" stop="20261222015000 +0400" channel="MBC3.mu"><title>KALA</title></programme>
+<programme start="20261222015000 +0400" stop="20261222022900 +0400" channel="MBC3.mu"><title>EXCERPTS FROM SHIV ABHISHEK</title></programme>
+<programme start="20261222022900 +0400" stop="20261222025500 +0400" channel="MBC3.mu"><title>CHARCHA</title></programme>
+<programme start="20261222025500 +0400" stop="20261222033000 +0400" channel="MBC3.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222033000 +0400" stop="20261222040000 +0400" channel="MBC3.mu"><title>VED KI SHIKSAHEIN</title></programme>
+<programme start="20261222040000 +0400" stop="20261222042900 +0400" channel="MBC3.mu"><title>KALA</title></programme>
+<programme start="20261222042900 +0400" stop="20261222050000 +0400" channel="MBC3.mu"><title>CHARCHA</title></programme>
+<programme start="20261222050000 +0400" stop="20261222070000 +0400" channel="MBC3.mu"><title>AASTHA TV</title></programme>
+<programme start="20261222070000 +0400" stop="20261222072500 +0400" channel="MBC3.mu"><title>VED KI SHIKSAHEIN</title></programme>
+<programme start="20261222072500 +0400" stop="20261222075800 +0400" channel="MBC3.mu"><title>KALA</title></programme>
+<programme start="20261222075800 +0400" stop="20261222080900 +0400" channel="MBC3.mu"><title>GURU AUR BHOLE</title></programme>
+<programme start="20261222080900 +0400" stop="20261222082000 +0400" channel="MBC3.mu"><title>GURU AUR BHOLE</title></programme>
+<programme start="20261222082000 +0400" stop="20261222090000 +0400" channel="MBC3.mu"><title>TARAK MEHTA</title></programme>
+<programme start="20261222090000 +0400" stop="20261222100000 +0400" channel="MBC3.mu"><title>LIVE FROM STUDIO D</title></programme>
+<programme start="20261222100000 +0400" stop="20261222102100 +0400" channel="MBC3.mu"><title>KUNDALI BHAGYA</title></programme>
+<programme start="20261222102100 +0400" stop="20261222104200 +0400" channel="MBC3.mu"><title>KUNDALI BHAGYA</title></programme>
+<programme start="20261222104200 +0400" stop="20261222110300 +0400" channel="MBC3.mu"><title>KUNDALI BHAGYA</title></programme>
+<programme start="20261222110300 +0400" stop="20261222113000 +0400" channel="MBC3.mu"><title>KUNDALI BHAGYA</title></programme>
+<programme start="20261222113000 +0400" stop="20261222120000 +0400" channel="MBC3.mu"><title>SHIV SHAKTI</title></programme>
+<programme start="20261222120000 +0400" stop="20261222142600 +0400" channel="MBC3.mu"><title>AGENT VINOD</title></programme>
+<programme start="20261222142600 +0400" stop="20261222150000 +0400" channel="MBC3.mu"><title>GHAZAL KE SAAYE</title></programme>
+<programme start="20261222150000 +0400" stop="20261222152000 +0400" channel="MBC3.mu"><title>SAMACHAR</title></programme>
+<programme start="20261222152000 +0400" stop="20261222152500 +0400" channel="MBC3.mu"><title>SAYINGS RADHA KRISHNA</title></programme>
+<programme start="20261222152500 +0400" stop="20261222154900 +0400" channel="MBC3.mu"><title>RANG TARANG</title></programme>
+<programme start="20261222154900 +0400" stop="20261222161000 +0400" channel="MBC3.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
+<programme start="20261222161000 +0400" stop="20261222163000 +0400" channel="MBC3.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
+<programme start="20261222163000 +0400" stop="20261222171000 +0400" channel="MBC3.mu"><title>AAJ KI CHARCHA</title></programme>
+<programme start="20261222171000 +0400" stop="20261222173200 +0400" channel="MBC3.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
+<programme start="20261222173200 +0400" stop="20261222180000 +0400" channel="MBC3.mu"><title>SHIV SHAKTI</title></programme>
+<programme start="20261222180000 +0400" stop="20261222183000 +0400" channel="MBC3.mu"><title>SAMACHAR</title></programme>
+<programme start="20261222183000 +0400" stop="20261222183100 +0400" channel="MBC3.mu"><title>SAYINGS RADHA KRISHNA</title></programme>
+<programme start="20261222183100 +0400" stop="20261222184600 +0400" channel="MBC3.mu"><title>SARAK SURAKSHA/ ROAD SAFETY</title></programme>
+<programme start="20261222184600 +0400" stop="20261222190100 +0400" channel="MBC3.mu"><title>GYAN VIGYAN</title></programme>
+<programme start="20261222190100 +0400" stop="20261222195700 +0400" channel="MBC3.mu"><title>NATYA KALA</title></programme>
+<programme start="20261222195700 +0400" stop="20261222203000 +0400" channel="MBC3.mu"><title>PRAKRITI</title></programme>
+<programme start="20261222203000 +0400" stop="20261222210000 +0400" channel="MBC3.mu"><title>DHARM YODDHA GARUD</title></programme>
+<programme start="20261222210000 +0400" stop="20261222233100 +0400" channel="MBC3.mu"><title>MASTANA</title></programme>
+<programme start="20261222233100 +0400" stop="20261222235500 +0400" channel="MBC3.mu"><title>SHRIMAD RAMAYAN</title></programme>
+<programme start="20261222235500 +0400" stop="20261223000000 +0400" channel="MBC3.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222013500 +0400" stop="20261222020100 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
+<programme start="20261222020100 +0400" stop="20261222023100 +0400" channel="MBC4.mu"><title>UDNE KI AASHA</title></programme>
+<programme start="20261222023100 +0400" stop="20261222030100 +0400" channel="MBC4.mu"><title>DO CHUTKI SINDOOR</title></programme>
+<programme start="20261222030100 +0400" stop="20261222033000 +0400" channel="MBC4.mu"><title>PANDYA STORE</title></programme>
+<programme start="20261222033000 +0400" stop="20261222040100 +0400" channel="MBC4.mu"><title>MANNAT – HAR KHUSHI PAANE KI</title></programme>
+<programme start="20261222040100 +0400" stop="20261222043100 +0400" channel="MBC4.mu"><title>SAAVI KI SAVAARI</title></programme>
+<programme start="20261222043100 +0400" stop="20261222045700 +0400" channel="MBC4.mu"><title>ANUPAMAA</title></programme>
+<programme start="20261222045700 +0400" stop="20261222050100 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
+<programme start="20261222050100 +0400" stop="20261222053000 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
+<programme start="20261222053000 +0400" stop="20261222060100 +0400" channel="MBC4.mu"><title>DHRUV TARA</title></programme>
+<programme start="20261222060100 +0400" stop="20261222063100 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222063100 +0400" stop="20261222070100 +0400" channel="MBC4.mu"><title>ALADDIN – NAAM TOH SUNA HOGA</title></programme>
+<programme start="20261222070100 +0400" stop="20261222093100 +0400" channel="MBC4.mu"><title>PYARE MOHAN</title></programme>
+<programme start="20261222093100 +0400" stop="20261222100000 +0400" channel="MBC4.mu"><title>UDNE KI AASHA</title></programme>
+<programme start="20261222100000 +0400" stop="20261222103000 +0400" channel="MBC4.mu"><title>DO CHUTKI SINDOOR</title></programme>
+<programme start="20261222103000 +0400" stop="20261222110000 +0400" channel="MBC4.mu"><title>PANDYA STORE</title></programme>
+<programme start="20261222110000 +0400" stop="20261222113000 +0400" channel="MBC4.mu"><title>MANNAT – HAR KHUSHI PAANE KI</title></programme>
+<programme start="20261222113000 +0400" stop="20261222120100 +0400" channel="MBC4.mu"><title>SAAVI KI SAVAARI</title></programme>
+<programme start="20261222120100 +0400" stop="20261222122700 +0400" channel="MBC4.mu"><title>ANUPAMAA</title></programme>
+<programme start="20261222122700 +0400" stop="20261222123000 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
+<programme start="20261222123000 +0400" stop="20261222130100 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
+<programme start="20261222130100 +0400" stop="20261222133000 +0400" channel="MBC4.mu"><title>DHRUV TARA</title></programme>
+<programme start="20261222133000 +0400" stop="20261222140000 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222140000 +0400" stop="20261222142500 +0400" channel="MBC4.mu"><title>ALADDIN – NAAM TOH SUNA HOGA</title></programme>
+<programme start="20261222142500 +0400" stop="20261222144900 +0400" channel="MBC4.mu"><title>RADHA MOHAN</title></programme>
+<programme start="20261222144900 +0400" stop="20261222151400 +0400" channel="MBC4.mu"><title>DHARM YODDHA GARUD</title></programme>
+<programme start="20261222151400 +0400" stop="20261222180000 +0400" channel="MBC4.mu"><title>MR. AZAAD</title></programme>
+<programme start="20261222180000 +0400" stop="20261222183000 +0400" channel="MBC4.mu"><title>SAMACHAR</title></programme>
+<programme start="20261222183000 +0400" stop="20261222183100 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
+<programme start="20261222183100 +0400" stop="20261222190300 +0400" channel="MBC4.mu"><title>UDNE KI AASHA</title></programme>
+<programme start="20261222190300 +0400" stop="20261222193000 +0400" channel="MBC4.mu"><title>DO CHUTKI SINDOOR</title></programme>
+<programme start="20261222193000 +0400" stop="20261222200200 +0400" channel="MBC4.mu"><title>PANDYA STORE</title></programme>
+<programme start="20261222200200 +0400" stop="20261222203000 +0400" channel="MBC4.mu"><title>MANNAT – HAR KHUSHI PAANE KI</title></programme>
+<programme start="20261222203000 +0400" stop="20261222205900 +0400" channel="MBC4.mu"><title>SAAVI KI SAVAARI</title></programme>
+<programme start="20261222205900 +0400" stop="20261222212600 +0400" channel="MBC4.mu"><title>ANUPAMAA</title></programme>
+<programme start="20261222212600 +0400" stop="20261222213400 +0400" channel="MBC4.mu"><title>SAYINGS SHIV SHAKTI</title></programme>
+<programme start="20261222213400 +0400" stop="20261222220600 +0400" channel="MBC4.mu"><title>PYAAR KA PEHLA ADHYAYA: SHIV SHAKTI</title></programme>
+<programme start="20261222220600 +0400" stop="20261222223400 +0400" channel="MBC4.mu"><title>DHRUV TARA</title></programme>
+<programme start="20261222223400 +0400" stop="20261222230100 +0400" channel="MBC4.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222230100 +0400" stop="20261222233000 +0400" channel="MBC4.mu"><title>ALADDIN – NAAM TOH SUNA HOGA</title></programme>
+<programme start="20261222233000 +0400" stop="20261223000000 +0400" channel="MBC4.mu"><title>MR. AZAAD</title></programme>
+<programme start="20261222002100 +0400" stop="20261222004800 +0400" channel="MBC5.mu"><title>ECO AFRICA</title></programme>
+<programme start="20261222004800 +0400" stop="20261222011400 +0400" channel="MBC5.mu"><title>A MEDITERRANEAN JOURNEY</title></programme>
+<programme start="20261222011400 +0400" stop="20261222014000 +0400" channel="MBC5.mu"><title>THE 77 PERCENT</title></programme>
+<programme start="20261222014000 +0400" stop="20261222020600 +0400" channel="MBC5.mu"><title>IN GOOD SHAPE</title></programme>
+<programme start="20261222020600 +0400" stop="20261222024900 +0400" channel="MBC5.mu"><title>STUMBLING STONES: LEST WE FORGET</title></programme>
+<programme start="20261222024900 +0400" stop="20261222033200 +0400" channel="MBC5.mu"><title>WALL, BUNKER, GREEN BELT: THE NEW CULTURE OF REMEMBRANCE</title></programme>
+<programme start="20261222033200 +0400" stop="20261222041400 +0400" channel="MBC5.mu"><title>HOW DO WE WANT TO DIE?</title></programme>
+<programme start="20261222041400 +0400" stop="20261222050600 +0400" channel="MBC5.mu"><title>OLD ENMITIES, NEW FRIENDSHIPS</title></programme>
+<programme start="20261222050600 +0400" stop="20261222053200 +0400" channel="MBC5.mu"><title>TOMORROW TODAY</title></programme>
+<programme start="20261222053200 +0400" stop="20261222060000 +0400" channel="MBC5.mu"><title>CLIMATE AHOY: HOW SHIPS CAN BECOME CLEANER</title></programme>
+<programme start="20261222060000 +0400" stop="20261222062600 +0400" channel="MBC5.mu"><title>ECO AFRICA</title></programme>
+<programme start="20261222062600 +0400" stop="20261222065200 +0400" channel="MBC5.mu"><title>OFF TO SCOTLAND: HAPPINESS, SOLITUDE AND OYSTERS</title></programme>
+<programme start="20261222065200 +0400" stop="20261222070000 +0400" channel="MBC5.mu"><title>JAPAN VIDEO TOPICS  2024/2025 NO 2: NOVEMBER 2024</title></programme>
+<programme start="20261222070000 +0400" stop="20261222083100 +0400" channel="MBC5.mu"><title>OPERATION GRIZZLI / BIG TRIP 2: SPECIAL DELIVERY</title></programme>
+<programme start="20261222083100 +0400" stop="20261222084200 +0400" channel="MBC5.mu"><title>MUSH MUSH AND THE MUSHABLES</title></programme>
+<programme start="20261222084200 +0400" stop="20261222085400 +0400" channel="MBC5.mu"><title>MUSH MUSH AND THE MUSHABLES</title></programme>
+<programme start="20261222085400 +0400" stop="20261222085800 +0400" channel="MBC5.mu"><title>CHARLOTTE AUX FRAISES : À LA CONQUÊTE DE LA GRANDE VILLE / STRAWBERRY SHORTCAKE BERRY IN THE BIG CITY</title></programme>
+<programme start="20261222085800 +0400" stop="20261222103600 +0400" channel="MBC5.mu"><title>LE MYSTERE DU LIVRE SACRE / THE MERCATOR TRAIL</title></programme>
+<programme start="20261222103600 +0400" stop="20261222111100 +0400" channel="MBC5.mu"><title>ALL THE ANSWERS</title></programme>
+<programme start="20261222111100 +0400" stop="20261222113000 +0400" channel="MBC5.mu"><title>UNSEEN</title></programme>
+<programme start="20261222113000 +0400" stop="20261222125600 +0400" channel="MBC5.mu"><title>L'IMPERMEABLE MAGIQUE / THE MAGICIAN'S RAINCOAT</title></programme>
+<programme start="20261222125600 +0400" stop="20261222133000 +0400" channel="MBC5.mu"><title>IN GOOD SHAPE</title></programme>
+<programme start="20261222133000 +0400" stop="20261222145600 +0400" channel="MBC5.mu"><title>BEETHOVEN SAUVE NOËL / BEETHOVEN'S CHRISTMAS ADVENTURE</title></programme>
+<programme start="20261222145600 +0400" stop="20261222150700 +0400" channel="MBC5.mu"><title>TAYO THE LITTLE BUS</title></programme>
+<programme start="20261222150700 +0400" stop="20261222151800 +0400" channel="MBC5.mu"><title>ZOUK / ZOUK THE LITTLE WITCH</title></programme>
+<programme start="20261222151800 +0400" stop="20261222154100 +0400" channel="MBC5.mu"><title>GO, DOG. GO! / FONCE, TOUTOU, FONCE !</title></programme>
+<programme start="20261222154100 +0400" stop="20261222155300 +0400" channel="MBC5.mu"><title>LES SCHTROUMPFS / THE SMURFS</title></programme>
+<programme start="20261222155300 +0400" stop="20261222161600 +0400" channel="MBC5.mu"><title>FAST &amp; FURIOUS : SPY RACERS / FAST AND FURIOUS : LES ESPIONS DANS LA COURSE (RIO)</title></programme>
+<programme start="20261222161600 +0400" stop="20261222163900 +0400" channel="MBC5.mu"><title>DRAGONS : THE NINE REALM / DRAGONS : LES NEUF ROYAUMES</title></programme>
+<programme start="20261222163900 +0400" stop="20261222165300 +0400" channel="MBC5.mu"><title>SHUKE ET BEITA 3</title></programme>
+<programme start="20261222165300 +0400" stop="20261222171300 +0400" channel="MBC5.mu"><title>ULTRA VIOLET &amp; BLACK SCORPION</title></programme>
+<programme start="20261222171300 +0400" stop="20261222180600 +0400" channel="MBC5.mu"><title>THE LOGIC OF THE MANY: THE SWARM PRINCIPLE</title></programme>
+<programme start="20261222180600 +0400" stop="20261222183200 +0400" channel="MBC5.mu"><title>REV: THE GLOBAL AUTO AND MOBILITY SHOW</title></programme>
+<programme start="20261222183200 +0400" stop="20261222184100 +0400" channel="MBC5.mu"><title>DELICIOUS MORNING</title></programme>
+<programme start="20261222184100 +0400" stop="20261222190000 +0400" channel="MBC5.mu"><title>SHIFT</title></programme>
+<programme start="20261222190000 +0400" stop="20261222193000 +0400" channel="MBC5.mu"><title>MADE IN GERMANY</title></programme>
+<programme start="20261222193000 +0400" stop="20261222200300 +0400" channel="MBC5.mu"><title>GLOBAL US</title></programme>
+<programme start="20261222200300 +0400" stop="20261222203000 +0400" channel="MBC5.mu"><title>LES LARMES DE LA TERRE/TERRA E PAIXAO</title></programme>
+<programme start="20261222203000 +0400" stop="20261222205200 +0400" channel="MBC5.mu"><title>NEWS</title></programme>
+<programme start="20261222205200 +0400" stop="20261222213700 +0400" channel="MBC5.mu"><title>ÉCLATS DE VIE / BROKEN LIVES</title></programme>
+<programme start="20261222213700 +0400" stop="20261222214100 +0400" channel="MBC5.mu"><title>FOOD UP!</title></programme>
+<programme start="20261222214100 +0400" stop="20261222221400 +0400" channel="MBC5.mu"><title>INITIATIVE AFRICA</title></programme>
+<programme start="20261222221400 +0400" stop="20261222225700 +0400" channel="MBC5.mu"><title>FROM HOARDING TO DIOGENES SYNDROME</title></programme>
+<programme start="20261222225700 +0400" stop="20261222232600 +0400" channel="MBC5.mu"><title>EUROMAXX</title></programme>
+<programme start="20261222232600 +0400" stop="20261223000000 +0400" channel="MBC5.mu"><title>PRIVATE JETS: THE HEIGHT OF LUXURY AT WHAT PRICE?</title></programme>
+<programme start="20261222000200 +0400" stop="20261222090000 +0400" channel="MBC11.mu"><title>DD SPORTS</title></programme>
+<programme start="20261222090000 +0400" stop="20261222092300 +0400" channel="MBC11.mu"><title>SPORT FISHING WITH DAN HERNANDEZ</title></programme>
+<programme start="20261222092300 +0400" stop="20261222095000 +0400" channel="MBC11.mu"><title>REV: THE GLOBAL AUTO AND MOBILITY SHOW</title></programme>
+<programme start="20261222095000 +0400" stop="20261222101800 +0400" channel="MBC11.mu"><title>FOOTBALL REVIEW</title></programme>
+<programme start="20261222101800 +0400" stop="20261222111600 +0400" channel="MBC11.mu"><title>FIFA HG CUP 2025</title></programme>
+<programme start="20261222111600 +0400" stop="20261222113000 +0400" channel="MBC11.mu"><title>FLASH DASH</title></programme>
+<programme start="20261222113000 +0400" stop="20261222125400 +0400" channel="MBC11.mu"><title>LE TEMPS DES CHAMPIONS</title></programme>
+<programme start="20261222125400 +0400" stop="20261222132000 +0400" channel="MBC11.mu"><title>THE EVOLUTION OF SPORT</title></programme>
+<programme start="20261222132000 +0400" stop="20261222141600 +0400" channel="MBC11.mu"><title>DRIVING FORCE</title></programme>
+<programme start="20261222141600 +0400" stop="20261222144300 +0400" channel="MBC11.mu"><title>SPORT FISHING WITH DAN HERNANDEZ</title></programme>
+<programme start="20261222144300 +0400" stop="20261222151100 +0400" channel="MBC11.mu"><title>FOOTBALL REVIEW</title></programme>
+<programme start="20261222151100 +0400" stop="20261222152500 +0400" channel="MBC11.mu"><title>FLASH DASH</title></programme>
+<programme start="20261222152500 +0400" stop="20261222155500 +0400" channel="MBC11.mu"><title>REV: THE GLOBAL AUTO AND MOBILITY SHOW</title></programme>
+<programme start="20261222155500 +0400" stop="20261222175800 +0400" channel="MBC11.mu"><title>FOOTBALL LA LIGA ROUND 17 : FC SEVILLA V/S RACING SANTANDER</title></programme>
+<programme start="20261222175800 +0400" stop="20261222182500 +0400" channel="MBC11.mu"><title>WHATS NEWS</title></programme>
+<programme start="20261222182500 +0400" stop="20261222194600 +0400" channel="MBC11.mu"><title>LE TEMPS DES CHAMPIONS</title></programme>
+<programme start="20261222194600 +0400" stop="20261222201500 +0400" channel="MBC11.mu"><title>SPORT CONFIDENTIAL</title></programme>
+<programme start="20261222201500 +0400" stop="20261222210000 +0400" channel="MBC11.mu"><title>CLUB DES FAN CLUBS</title></programme>
+<programme start="20261222210000 +0400" stop="20261222212900 +0400" channel="MBC11.mu"><title>ABU</title></programme>
+<programme start="20261222212900 +0400" stop="20261222235800 +0400" channel="MBC11.mu"><title>SUPERTRI CHICAGO</title></programme>
+<programme start="20261222235800 +0400" stop="20261223000000 +0400" channel="MBC11.mu"><title>FIFA HG CUP 2025</title></programme>
+<programme start="20261222000100 +0400" stop="20261222004000 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222004000 +0400" stop="20261222011200 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222011200 +0400" stop="20261222035500 +0400" channel="MBC16.mu"><title>AGNEEPATH</title></programme>
+<programme start="20261222035500 +0400" stop="20261222041700 +0400" channel="MBC16.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222041700 +0400" stop="20261222044000 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
+<programme start="20261222044000 +0400" stop="20261222045100 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
+<programme start="20261222045100 +0400" stop="20261222051200 +0400" channel="MBC16.mu"><title>TENALI RAMA  (SERIAL)</title></programme>
+<programme start="20261222051200 +0400" stop="20261222053500 +0400" channel="MBC16.mu"><title>DHARM YODDHA GARUD</title></programme>
+<programme start="20261222053500 +0400" stop="20261222061400 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222061400 +0400" stop="20261222064600 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222064600 +0400" stop="20261222092900 +0400" channel="MBC16.mu"><title>AGNEEPATH</title></programme>
+<programme start="20261222092900 +0400" stop="20261222095100 +0400" channel="MBC16.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222095100 +0400" stop="20261222101300 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
+<programme start="20261222101300 +0400" stop="20261222102500 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
+<programme start="20261222102500 +0400" stop="20261222103500 +0400" channel="MBC16.mu"><title>GURU AUR BHOLE</title></programme>
+<programme start="20261222103500 +0400" stop="20261222105600 +0400" channel="MBC16.mu"><title>TENALI RAMA  (SERIAL)</title></programme>
+<programme start="20261222105600 +0400" stop="20261222111900 +0400" channel="MBC16.mu"><title>DHARM YODDHA GARUD</title></programme>
+<programme start="20261222111900 +0400" stop="20261222114900 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222114900 +0400" stop="20261222122800 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222122800 +0400" stop="20261222125900 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222125900 +0400" stop="20261222154300 +0400" channel="MBC16.mu"><title>AGNEEPATH</title></programme>
+<programme start="20261222154300 +0400" stop="20261222160500 +0400" channel="MBC16.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222160500 +0400" stop="20261222162700 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
+<programme start="20261222162700 +0400" stop="20261222163800 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
+<programme start="20261222163800 +0400" stop="20261222164900 +0400" channel="MBC16.mu"><title>GURU AUR BHOLE</title></programme>
+<programme start="20261222164900 +0400" stop="20261222171000 +0400" channel="MBC16.mu"><title>TENALI RAMA  (SERIAL)</title></programme>
+<programme start="20261222171000 +0400" stop="20261222173200 +0400" channel="MBC16.mu"><title>DHARM YODDHA GARUD</title></programme>
+<programme start="20261222173200 +0400" stop="20261222180200 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222180200 +0400" stop="20261222184100 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222184100 +0400" stop="20261222185800 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222185800 +0400" stop="20261222212400 +0400" channel="MBC16.mu"><title>DHANWAAN</title></programme>
+<programme start="20261222212400 +0400" stop="20261222214600 +0400" channel="MBC16.mu"><title>WAGLE KI DUNIYA - NAYI PEEDHI NAYE KISSEY</title></programme>
+<programme start="20261222214600 +0400" stop="20261222220800 +0400" channel="MBC16.mu"><title>KICKO</title></programme>
+<programme start="20261222220800 +0400" stop="20261222221900 +0400" channel="MBC16.mu"><title>YEH HAI OMI</title></programme>
+<programme start="20261222221900 +0400" stop="20261222223400 +0400" channel="MBC16.mu"><title>GURU AUR BHOLE</title></programme>
+<programme start="20261222223400 +0400" stop="20261222225500 +0400" channel="MBC16.mu"><title>TENALI RAMA  (SERIAL)</title></programme>
+<programme start="20261222225500 +0400" stop="20261222231600 +0400" channel="MBC16.mu"><title>DHARM YODDHA GARUD</title></programme>
+<programme start="20261222231600 +0400" stop="20261222234500 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222234500 +0400" stop="20261222235900 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
+<programme start="20261222235900 +0400" stop="20261223000000 +0400" channel="MBC16.mu"><title>AAJ AUR KAL BOLLYWOOD HITS</title></programme>
 </tv>
